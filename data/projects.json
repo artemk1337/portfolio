@@ -23,6 +23,21 @@
     },
     {
       "id": "02",
+      "title": "Codebase Memory MCP · Open Source",
+      "href": "https://github.com/DeusData/codebase-memory-mcp/pull/3301",
+      "featured": true,
+      "description": {
+        "ru": "Исправил исчерпание соединений MCP-демона: при заполнении пула он вытесняет самое давно неактивное соединение, а при переподключении восстанавливает сессию и фоновые задачи. Команды status и stop остаются доступны. PR #3301 смержен в main.",
+        "en": "Fixed connection exhaustion in the MCP daemon: when the pool is full, it evicts the least recently active idle connection and restores the session and its background work on reconnect. The status and stop commands remain available. PR #3301 was merged into main."
+      },
+      "tags": [
+        "C",
+        "Open Source",
+        "Merged PR"
+      ]
+    },
+    {
+      "id": "03",
       "title": "CupIT2020-DS-final",
       "href": "https://github.com/artemk1337/CupIT2020-DS-final",
       "description": {
@@ -32,7 +47,7 @@
       "tags": ["Data Science", "Hackathon", "3rd place"]
     },
     {
-      "id": "03",
+      "id": "04",
       "title": "Fintech Security Superhero",
       "href": "https://github.com/artemk1337/Fintech-Security-Superhero-hack-Final-stage",
       "description": {
@@ -42,7 +57,7 @@
       "tags": ["Hackathon", "Teamwork", "Delivery"]
     },
     {
-      "id": "04",
+      "id": "05",
       "title": "GoFast",
       "href": "https://github.com/artemk1337/gofast",
       "description": {
@@ -52,7 +67,7 @@
       "tags": ["Go", "Backend", "Modern stack"]
     },
     {
-      "id": "05",
+      "id": "06",
       "title": "lem-in",
       "href": "https://github.com/artemk1337/lem-in",
       "description": {
@@ -62,7 +77,7 @@
       "tags": ["C", "Algorithms", "Graphs"]
     },
     {
-      "id": "06",
+      "id": "07",
       "title": "Zernike transform",
       "href": "https://github.com/artemk1337/zernike_transform",
       "description": {
@@ -72,7 +87,7 @@
       "tags": ["Python", "Image processing", "Zernike"]
     },
     {
-      "id": "07",
+      "id": "08",
       "title": "ML Models on Pulsar",
       "href": "https://github.com/artemk1337/ML_test_all_models_on_pulsar",
       "description": {
@@ -82,7 +97,7 @@
       "tags": ["Python", "ML", "Metrics"]
     },
     {
-      "id": "08",
+      "id": "09",
       "title": "SiameseDCGAN",
       "href": "https://github.com/artemk1337/SiameseDCGAN-with-embedding-layers-and-contrastive-loss",
       "description": {
